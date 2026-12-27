@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- docs:getting-started:320da740 -->
+## Getting Started
+
+These steps describe a minimal local setup for gisnam.
+
+- Install the runtime required by the project.
+- Run the build from the repository root.
+<!-- /docs:getting-started:320da740 -->
